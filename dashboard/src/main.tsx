@@ -1,0 +1,6 @@
+import React from 'react';
+import {createRoot} from 'react-dom/client';
+import './style.css';
+const modules=['GPU Mining','CPU Mining','AI Computing','Distributed Computing','Bandwidth Sharing','Storage Sharing'];
+function App(){return <main className="mx-auto max-w-5xl p-8"><header className="mb-10"><p className="text-sm uppercase tracking-widest text-sky-300">Mazufa / Research & Development</p><h1 className="text-4xl font-semibold mt-3">AutoIncome 3.0</h1><p className="mt-4 text-slate-300">Automaattisen ansainnan kehitysympäristö</p></header><section className="rounded-xl border border-slate-700 p-5 mb-6" role="status"><h2 className="font-semibold">Esikatselu – ei yhteyttä palvelimeen</h2><p className="text-slate-300 mt-2">Toteutuneita tuloja tai reaaliaikaista telemetriaa ei ole saatavilla. Palveluita ei käynnistetä tästä käyttöliittymästä.</p></section><section aria-label="Moduulit" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{modules.map(m=><article key={m} className="rounded-xl bg-slate-800 p-5"><h2 className="font-semibold">{m}</h2><p className="text-sm text-slate-300 mt-3">Ei vahvistettua telemetriaa</p><p className="text-2xl mt-3">— €</p></article>)}</section><footer className="mt-10 text-sm text-slate-400">Kehitysversio · Ei taattua tuottoa</footer></main>}
+createRoot(document.getElementById('root')!).render(<App/>);
