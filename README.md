@@ -45,3 +45,6 @@ The default branch remains an offline demo. The feature branch `feature/controll
 - [Development instructions](AGENTS.md)
 
 Tokio, Axum, Reqwest, Serde, SQLx, Tracing and Lettre are selected technologies but are not yet integrated dependencies. No provider adapter, scheduler, process supervisor, database, REST API, dashboard, or live workload is implemented.
+
+
+CI verification: a fresh push is used to check whether the previous billing-related startup failure has cleared. Test results remain unverified until the workflow completes.
