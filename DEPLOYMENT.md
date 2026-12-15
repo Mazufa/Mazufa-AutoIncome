@@ -1,0 +1,4 @@
+# Deployment preview
+Cloudflare Pages: connect the repository, select the reviewed feature branch for preview, root directory dashboard, build command npm run build, output directory dist, Node 22. Do not select production until CI and review pass. No secrets in VITE variables. This frontend is static and does not connect to a backend.
+Oracle VPS: reserved for authenticated backend and support ticket service; no arbitrary remote commands or unattended access. PostgreSQL must remain private. Support requests require authentication and explicit consent; remote sessions are not implemented. No deployment or paid resource creation has been performed.
+Release gates: frontend build, API authentication, database integration tests, provider approval, security review, reliability and profitability tests.
