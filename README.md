@@ -32,19 +32,6 @@ Provider adapters -> verified telemetry -> profitability engine -> resource arbi
 No automatic payout or provider support is confirmed. No new spending or live service activation by default.
 
 
-## Current implementation status (2026-12-16)
-The default branch remains an offline demo. The feature branch `feature/controller-core-hardening` adds validated dry-run configuration, a profitability decision policy, an in-memory resource reservation model, a thermal guard with hysteresis, and 20 unit-test cases. These changes have not yet passed a verified CI run and are not production-ready.
-
-## Project references
-- [Architecture](ARCHITECTURE.md)
-- [Technology stack](TECH_STACK.md)
-- [Roadmap](ROADMAP.md)
-- [Tracked tasks](TASKS.md)
-- [Changelog](CHANGELOG.md)
-- [Security](SECURITY.md)
-- [Development instructions](AGENTS.md)
-
-Tokio, Axum, Reqwest, Serde, SQLx, Tracing and Lettre are selected technologies but are not yet integrated dependencies. No provider adapter, scheduler, process supervisor, database, REST API, dashboard, or live workload is implemented.
-
-
-CI verification: a fresh push is used to check whether the previous billing-related startup failure has cleared. Test results remain unverified until the workflow completes.
+## Current implementation status
+Core unit tests and Clippy passed on Windows and Linux in run 49675720029 before the runtime changes. The feature branch now includes a Tokio dry-run runtime, loopback-only Axum diagnostics, optional PostgreSQL observation persistence, structured logging and a static React preview. New CI results are pending. No live provider adapters, authenticated public API, actual revenue ledger, SMTP delivery or workload execution are implemented.
+See TASKS.md and DEPLOYMENT.md.
