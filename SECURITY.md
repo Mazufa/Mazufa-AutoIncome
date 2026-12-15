@@ -1,0 +1,2 @@
+# Security
+Offline demo only. Never commit credentials, wallet keys, personal data or backup contents. Provider workloads require isolated environments, explicit authorization and verified terms. Bandwidth sharing remains disabled pending network and abuse-risk review. No arbitrary command execution or automatic fund transfers. Do not expose a management API without authentication. Report vulnerabilities privately to the repository owner.
