@@ -1,4 +1,4 @@
-# Deployment preview
-Cloudflare Pages: connect the repository, select the reviewed feature branch for preview, root directory dashboard, build command npm run build, output directory dist, Node 22. Do not select production until CI and review pass. No secrets in VITE variables. This frontend is static and does not connect to a backend.
-Oracle VPS: reserved for authenticated backend and support ticket service; no arbitrary remote commands or unattended access. PostgreSQL must remain private. Support requests require authentication and explicit consent; remote sessions are not implemented. No deployment or paid resource creation has been performed.
-Release gates: frontend build, API authentication, database integration tests, provider approval, security review, reliability and profitability tests.
+# AutoIncome development deployment
+AutoIncome is separate from Mazufa IT Solutions. No remote support component belongs here.
+Run cargo run locally; the dry-run controller binds only 127.0.0.1:8080. GET /health and /status are local read-only diagnostics, not a public authenticated API. Optional DATABASE_URL enables PostgreSQL migrations and simulated observation persistence. Do not expose the port publicly. No provider telemetry or live execution is configured.
+Dashboard preview: Cloudflare Pages root dashboard, build npm run build, output dist, Node 22. Static preview only; no secrets in VITE variables. Production requires authenticated API, verified providers, database integration tests, security review and reliability tests.
