@@ -1,0 +1,2 @@
+# Development instructions
+Rust backend; no Python. Read README before changes. Work on develop or feature branches. Preserve all six planned modules, distinguish implemented from proposed. Do not claim production readiness without tests. No live workloads, purchases, payments, provider account changes or secrets without explicit approval. Keep personal backups isolated. Use synthetic data for tests.
