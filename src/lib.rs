@@ -144,3 +144,6 @@ mod tests {
         assert_eq!(evaluate_with_policy(Module::GpuMining, Estimate { age_seconds: 11, ..sample() }, config), Decision::Unavailable);
     }
 }
+
+pub mod scheduler;
+pub mod database;
