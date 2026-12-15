@@ -30,3 +30,18 @@ Provider adapters -> verified telemetry -> profitability engine -> resource arbi
 - [ ] Approve production only after successful tests.
 
 No automatic payout or provider support is confirmed. No new spending or live service activation by default.
+
+
+## Current implementation status (2026-12-16)
+The default branch remains an offline demo. The feature branch `feature/controller-core-hardening` adds validated dry-run configuration, a profitability decision policy, an in-memory resource reservation model, a thermal guard with hysteresis, and 20 unit-test cases. These changes have not yet passed a verified CI run and are not production-ready.
+
+## Project references
+- [Architecture](ARCHITECTURE.md)
+- [Technology stack](TECH_STACK.md)
+- [Roadmap](ROADMAP.md)
+- [Tracked tasks](TASKS.md)
+- [Changelog](CHANGELOG.md)
+- [Security](SECURITY.md)
+- [Development instructions](AGENTS.md)
+
+Tokio, Axum, Reqwest, Serde, SQLx, Tracing and Lettre are selected technologies but are not yet integrated dependencies. No provider adapter, scheduler, process supervisor, database, REST API, dashboard, or live workload is implemented.
