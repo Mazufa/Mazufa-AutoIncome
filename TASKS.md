@@ -8,9 +8,9 @@ Status: Done means implementation evidence exists; In progress means partial; Pe
 - [x] Private GitHub repository and main/develop branches.
 - [x] Rust crate and offline demonstration.
 - [x] Six module identifiers and initial profitability calculation.
-- [x] GitHub Actions workflow definition (execution result still requires investigation).
+- [x] GitHub Actions workflow definition (prior Windows/Linux CI passed).
 - [x] Safe-by-default development rules and security baseline.
-- [x] Configuration validation, dry-run-only enforcement, in-memory resource reservation, thermal hysteresis, expanded unit tests (feature branch; CI pending).
+- [x] Configuration validation, dry-run-only enforcement, in-memory resource reservation, thermal hysteresis, expanded unit tests (prior core CI passed).
 
 ## Phase 1 — feasibility and compliance
 - [ ] Verify Starlink CGNAT / IPv6 compatibility per provider.
@@ -34,15 +34,15 @@ Status: Done means implementation evidence exists; In progress means partial; Pe
 - [x] Dry-run-only configuration guard.
 - [x] In-memory resource arbitration model.
 - [x] Thermal guard model with hysteresis.
-- [ ] Tokio scheduler and cancellation.
+- [x] Tokio scheduler and cancellation; wired into dry-run main, new CI pending.
 - [ ] Provider adapter interface and health states.
 - [ ] Process supervision, bounded retries and recovery.
 - [ ] Persistent event and revenue ledger (SQLx/PostgreSQL).
-- [ ] Structured operational logging and metrics.
+- [ ] Structured operational logging added; metrics pending.
 
 ## Phase 4 — interfaces and operations
-- [ ] Authenticated Axum REST API.
-- [ ] React / TypeScript dashboard.
+- [ ] Loopback read-only Axum diagnostics added; authenticated API pending.
+- [ ] Static React / TypeScript preview added; telemetry integration pending.
 - [ ] Daily email report and exception notifications.
 - [ ] Deployment manifests and secret management.
 - [ ] Windows and Linux integration tests.
