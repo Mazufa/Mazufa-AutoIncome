@@ -13,3 +13,14 @@ async fn observations_round_trip() {
     let simulated: bool = sqlx::query_scalar("SELECT bool_and(simulated) FROM observations").fetch_one(&pool).await.unwrap();
     assert!(simulated);
 }
+
+#[tokio::test]
+#[ignore = "requires dedicated disposable PostgreSQL database"]
+async fn ledger_rejects_duplicate_and_negative_amounts() {
+    let url = std::env::var("DATABASE_URL").unwrap();
+    let pool = PgPoolOptions::new().connect(&url).await.unwrap();
+    database::migrate(&pool).await.unwrap();
+    assert!(mazufa_autoincome::ledger::record(&pool, "integration-ledger-1", 100, 25).await.unwrap());
+    assert!(!mazufa_autoincome::ledger::record(&pool, "integration-ledger-1", 100, 25).await.unwrap());
+    assert!(mazufa_autoincome::ledger::record(&pool, "integration-negative", -1, 0).await.is_err());
+}
