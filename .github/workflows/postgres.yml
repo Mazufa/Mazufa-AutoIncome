@@ -1,0 +1,26 @@
+name: PostgreSQL integration
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: disposable-test-only
+          POSTGRES_DB: autoincome_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U test -d autoincome_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgres://test:disposable-test-only@localhost:5432/autoincome_test
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --test postgres -- --ignored
