@@ -147,3 +147,5 @@ mod tests {
 
 pub mod scheduler;
 pub mod database;
+
+pub mod report;
